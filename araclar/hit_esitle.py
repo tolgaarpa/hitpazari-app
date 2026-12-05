@@ -17,7 +17,7 @@ DEGIS = [
     ('kaynak/vitrin/', 'vitrin/'),                             # dükkân vitrin fotoğrafları
     ('kaynak/referans/', 'referans/'),                         # giriş kolajı
     ('href="urun.html?id=${encodeURIComponent(id)}"', 'href="index.html#u=${encodeURIComponent(id)}"'),  # ürün: uygulamada kart olarak açılır
-    ('<a href="https://tolgaarpa.github.io/halalar-app/">Telefon uygulaması</a>', '<a href="https://tolgaarpa.github.io/hitpazari/">Web sitesi</a>'),
+    ('<a href="https://tolgaarpa.github.io/hitpazari-app/">Telefon uygulaması</a>', '<a href="https://tolgaarpa.github.io/hitpazari/">Web sitesi</a>'),
 ]
 for a, b in DEGIS:
     if a not in s:

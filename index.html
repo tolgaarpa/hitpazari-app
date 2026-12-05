@@ -682,9 +682,9 @@ const T=(()=>{
     for(const it of items){const dz0=it.z+camZ;if(dz0>P+900||dz0<-7000)continue;
       let X=it.yan?it.xa*(VW<768?450:Math.max(700,VW*0.7)):it.x*VW*0.5,dz=dz0;if(bak){const c=Math.cos(bak),sn=Math.sin(bak),Zr=dz0-P;const X2=X*c+Zr*sn;dz=-X*sn+Zr*c+P;X=X2}
       if(dz>250)continue;it.dz=dz;
-      let vis=1;if(dz>0)vis*=Math.max(0,(250-dz)/250);if(dz<-5500)vis*=Math.max(0,(7000+dz)/1500);if(it.thin)vis*=Math.min(1,Math.max(0,(dz+THIN_Z+500)/500));if(vis<=0.01)continue;
+      let vis=1;if(dz>0)vis*=Math.max(0,(250-dz)/250);if(dz<-4200)continue;if(dz<-3600)vis*=(4200+dz)/600;if(it.thin)vis*=Math.min(1,Math.max(0,(dz+THIN_Z+500)/500));if(vis<=0.01)continue;
       const im=IMG[it.u[0]];if(!im.complete||!im.naturalWidth)continue;
-      const fog=Math.min(1,Math.max(0,(-dz-2000)/10000)),k=P/(P-dz);
+      const fog=0,k=P/(P-dz);   /* arkada soluk ürün kalmasın (Tolga 05.12, sitedeki tünelle aynı) */
       it.op=(1-fog*0.6)*vis*(it.yan?bd:1)*(((it.i*0.7071)%1)<0.3?1-bd:1);if(it.op<0.01)continue;it.sw=it.w*SC*k;it.sh=it.sw*im.naturalHeight/im.naturalWidth;it.sx=VW/2+X*k;it.sy=VH/2+(it.y*VH*0.5)*k;
       if(it.sx+it.sw<-50||it.sx-it.sw>VW+50||it.sy+it.sh<-50||it.sy-it.sh>VH+50)continue;drawn.push(it)}
     drawn.sort((a,b)=>a.dz-b.dz);

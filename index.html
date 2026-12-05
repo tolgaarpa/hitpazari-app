@@ -407,6 +407,7 @@ html[data-tema="gunduz"] #tunel .tust .logo,html[data-tema="gunduz"] #tunel .tus
 <script src="https://tolgaarpa.github.io/hitpazari/veri/dukkan3.js"></script>
 <script>/* Ara filtreleri sitedeki veri/filtre.js ile aynı (yerel denemede yerel siteden) */document.write('<script src="'+(['8768','8769'].includes(location.port)?'http://localhost:8766/':'https://tolgaarpa.github.io/hitpazari/')+'veri/filtre.js"><\/script>')</script>
 <script>/* Görüş bildir sekmesi (test dönemi, sitedeki veri/gorus.js) */document.write('<script defer src="'+(['8768','8769'].includes(location.port)?'http://localhost:8772/':'https://tolgaarpa.github.io/hitpazari/')+'veri/gorus.js"><\/script>')</script>
+<script>/* telefonda alt kısayol bandı: sitedekiyle aynı dosya (veri/alt-bar.js, Tolga 05.12) */document.write('<script defer src="'+(['8768','8769'].includes(location.port)?'http://localhost:8772/':'https://tolgaarpa.github.io/hitpazari/')+'veri/alt-bar.js"><\/script>')</script>
 <script>/* dekupe konturu: sitedeki veri/kontur.js ile aynı kural; kırmızı, yeşil şimdilik örnek */
 let knM=null;function knS(id){if(!knM)knM=new Map(typeof DUKKAN3!=='undefined'?DUKKAN3.urunler.map((u,i)=>['d3:'+u.id,{k:u.kategori,i}]):[]);const b=knM.get(id);if(!b)return '';return b.i%9===0?'kn-k':b.i%9===4?'kn-y':b.k==='Beyaz Eşya'?'kn-s':''}</script>
 <script>
